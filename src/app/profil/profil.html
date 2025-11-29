@@ -1,0 +1,23 @@
+<div class="col-12 m-3">
+    @if(isEligible){
+    <h4 class="text-success fw-bold">Vous êtes éligible à une inscription Premium</h4>
+    } @else{
+    <h4 class="text-danger fw-bold">Vous n'êtes pas éligible à une inscription Premium</h4>
+    }
+    <ul>
+        <li>{{dumyData.id}}</li>
+        <li>{{dumyData.nom}}</li>
+        <li>{{dumyData.email}}</li>
+        <li>{{dumyData.inscription}}</li>
+    </ul>
+</div>
+<div>
+    @for(data of apiData; track data.id){
+    <div class="card m-2 p-2">
+        <h5>{{ data.id}}</h5>
+        <p>{{ data.name}}</p>
+        <p>{{ data.username}}</p>
+        <p>{{ data.email}}</p>
+    </div>
+    }
+</div>
